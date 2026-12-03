@@ -1,0 +1,16 @@
+# PokéAPI response cache (re-downloaded when missing)
+poke_cache/
+
+# Python
+.venv/
+__pycache__/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+
+# macOS
+.DS_Store
