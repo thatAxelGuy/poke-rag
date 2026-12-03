@@ -97,3 +97,7 @@ Change these at the top of the notebook (`COMPARE_MODELS` is in the comparison s
 Pokémon data comes from [PokéAPI](https://pokeapi.co/). Please respect its
 [fair-use policy](https://pokeapi.co/docs/v2#fairuse): the notebook caches every response, so each resource is fetched only once.
 Pokémon and Pokémon character names are trademarks of Nintendo.
+
+## License
+
+The code is released under the [MIT License](LICENSE). It doesn't cover Pokémon names, characters or PokéAPI data.
